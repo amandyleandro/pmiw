@@ -1,25 +1,32 @@
 @import url('https://fonts.googleapis.com/css2?family=Bellefair&family=Ledger&display=swap');
 
+:root {
+    --sd-bg: rgba(8, 14, 24, 0.92);
+    --sd-color: #007CFE;
+}
+
 @font-face {
     font-family: "Justinian";
     src: url("fonts/Justv2.ttf");
 }
 
 body {
-    background-color: #080e18;
     color: #f5f5f5;
     font-family: "Bellefair", serif;
+    background-image: url("img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 section {
-    padding: 60px 30px;
+    padding: 60px 16px;
 }
 
 p {
     font-size: 20px;
     margin-bottom: 0px;
 }
-
 
 /* HEADER */
 
@@ -30,12 +37,6 @@ p {
     padding: 0px 20px;
     position: absolute;
     z-index: 10;
-}
-
-#menuPrincipal.show {
-    margin-top: 25px;
-    /* background-color: #040f1b75; */
-    border-radius: 10px;
 }
 
 /* LOGO */
@@ -62,73 +63,73 @@ p {
     color: #007CFE;
 }
 
-#inicio{
-    min-height: 950px;
+/* BANNER INICIO */
+
+#inicio {
+    min-height: 100vh;
     background-image: url("img/bannerPrincipal.png");
     background-position: center;
-    display: flex;
+    background-size: cover;
+    background-repeat: no-repeat;
     padding-right: 20px;
-    position: relative;
     border-radius: 0px 0px 60px 60px;
 }
 
-.contenido-banner{
+.contenido-banner {
     margin-top: 9rem;
 }
 
-.info-banner{
+.info-banner {
     color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
     text-align: right;
 }
-.info-banner h1{
-    font-size: 36px;
+
+.info-banner h1 {
+    font-size: 44px;
+    line-height: 1.15;
     font-family: "Justinian";
+    white-space: nowrap;
 }
 
-.info-banner h2{
+.info-banner h2 {
     font-size: 20px;
+    line-height: 1.3;
     font-family: "Justinian";
+    margin-top: 8px;
 }
 
-.info-banner p{
+.info-banner p {
     margin-top: 25px;
 }
 
-.btn-banner{
+.btn-banner {
     margin-top: 25px;
 }
 
-.btn-banner a{
+.btn-banner a {
     font-size: 24px;
 }
 
-.btn-outline-secondary{
-    color: #f5f5f5;
-}
-
-.btn-primary{
-    background-color: #007CFE;
-}
-
-.btn-primary {
-    --bs-btn-hover-bg: transparent;
-    --bs-btn-hover-border-color: #007CFE;
-}
-
 .btn-outline-secondary {
+    color: #f5f5f5;
     --bs-btn-hover-bg: transparent;
     --bs-btn-hover-color: #007CFE;
     --bs-btn-hover-border-color: #007CFE;
 }
 
-.creditos-banner {
-    position: absolute;
-    bottom: 15px;
-    left: 40px;
-    right: 40px;
-    padding: 15px 25px;
-    display: flex;
-    justify-content: space-between;
+.btn-primary {
+    background-color: #007CFE;
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-hover-border-color: #007CFE;
+}
+
+footer{
+    border-top: 1px solid #007CFE;
+    background-color: #0000008f;
+    padding: 50px 150px;
 }
 
 .separador {
@@ -137,43 +138,151 @@ p {
     background-color: #007CFE;
 }
 
-.info-integrantes, .info-facultad{
+.info-integrantes, .info-facultad {
+    align-items: center;
+}
+
+/* SECCIÓNES */
+
+.titulo-con-logo {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 14px;
+    border-left: 3px solid #007CFE;
+    padding-left: 14px;
+    margin-bottom: 18px;
+}
+
+.titulo-con-logo h2 {
+    font-family: "Justinian", serif;
+    font-size: 36px;
+    color: #f5f5f5;
+    margin-bottom: 0;
+}
+
+.titulo-con-logo h3 {
+    font-family: "Justinian", serif;
+    font-size: 36px;
+    margin: 0px 15px;
+    color: #007CFE;
+}
+
+/* SECCIÓN HISTORIA */
+
+.historia-texto p {
+    font-size: 20px;
+    line-height: 1.55;
+    color: #f5f5f5;
+    margin-bottom: 16px;
+}
+
+.historia-img {
+    max-width: 380px;
+    width: 100%;
+    border: 1px solid rgba(0, 124, 254, 0.35);
+}
+
+/* SECCIÓN NOVELA INTERACTIVA */
+
+#novela p {
+    max-width: 720px;
+    line-height: 1.55;
+    color: #f5f5f5;
+}
+
+/* SECCIÓN PROCESO DE PRODUCCIÓN */
+
+.produccion-intro {
+    font-size: 20px;
+    color: #d6dde6;
+    max-width: 780px;
+    margin-bottom: 24px;
+}
+
+.tarjeta-produccion {
+    background-color: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    padding: 24px 20px;
+}
+
+.tarjeta-produccion:hover {
+    border: 1px solid #007CFE;
+}
+
+.paso-numero {
+    display: inline-block;
+    font-family: "Justinian", serif;
+    font-size: 18px;
+    color: #007CFE;
+    margin-bottom: 10px;
+}
+
+.tarjeta-produccion h3 {
+    font-family: "Justinian", serif;
+    font-size: 22px;
+    color: #f5f5f5;
+    margin-bottom: 12px;
+}
+
+.tarjeta-produccion p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #d6dde6;
+}
+
+.btn-iniciar-Aventura{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-iniciar-Aventura button{
+    padding: 18px 36px;
+    font-size: 24px;
 }
 
 
-@media (max-width: 770px) {
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
     #inicio {
-        /*min-width: 770px;
-        height: 100%;*/
-        background-position: top center;
+        min-height: 90vh;
         background-image: url("img/bannerPrincipalMobile.png");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        border-radius: 0px 0px 30px 30px;
     }
-}
 
-@media (max-width: 767.98px) {
-    
     .encabezado .navbar-brand img {
-    width: 100px;
-    height: auto;
+        width: 100px;
+        height: auto;
     }
 
-    .contenido-banner{
+    .encabezado {
+        background-color: #000000dc;
+    }
+
+    #menuPrincipal.show {
+        padding-top: 25px;
+    }
+
+    .contenido-banner {
         margin-top: 5rem;
     }
 
     .info-banner h1 {
         font-size: 26px;
+        white-space: normal;
+        text-align: center;
         padding-right: 0px;
     }
 
-    .info-banner h2 {
-        font-size: 20px;
-    }
-
     .info-banner p {
+        margin-top: 12px;
         font-size: 20px;
     }
 
@@ -181,4 +290,32 @@ p {
         font-size: 20px;
     }
 
+    .titulo-con-logo h2 {
+        font-size: 32px;
+    }
+
+    .aventura-contenido {
+        flex-direction: column;
+    }
+
+    .btn-iniciar-Aventura {
+        margin-top: 24px;
+    }
+
+    .btn-iniciar-Aventura button{
+        padding: 12px 24px;
+    }
+
+    .info-integrantes, .info-facultad {
+        text-align: left;
+        margin-top: 20px;
+    }
+
+    .info-integrantes p, .info-facultad p{
+        width: 100%;
+    }
+
+    footer{
+        padding: 50px 20px;   
+    }
 }
